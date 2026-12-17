@@ -1,24 +1,19 @@
-﻿# Mengabaikan folder hasil kompilasi/build
-build/
-build_*/
-out/
-bin/
-.vs/
-
-# Local backups and diagnostic logs
-backup_*.zip
-backup_*/
-debug.log
-
-# Mengabaikan file database lokal
-*.db
-memory.db
-
-# Mengabaikan file konfigurasi IDE bawaan VS Code (opsional)
-.vscode/
-
-# Local fine-tuning artifacts and model caches
-training/outputs/
-training/checkpoints/
-training/.cache/
-training/wandb/
+.backup/
+build*/
+target/
+*.db*
+*.sqlite*
+*.sock
+*.log
+*.gguf
+*.bin
+*.safetensors
+*.pem
+*.key
+.env*
+*credentials*
+*secret*
+config/local*
+id_rsa*
+id_ed25519*
+.whisper-history.git/
