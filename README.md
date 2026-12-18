@@ -9,6 +9,13 @@
 ![SQLite](https://img.shields.io/badge/Memory-SQLite-003B57?style=flat-square&logo=sqlite)
 ![Status](https://img.shields.io/badge/Status-Active_Development-2ea44f?style=flat-square)
 
+## Character Preview
+
+![Yukihana Character](assets/yukihana.png)
+
+## Conversation Preview
+
+![Yukihana Conversation](assets/speech-screen.png)
 ## Overview
 
 Yukihana is a personal AI agent designed and developed by Ramzy Junfaris Hamonangan.
