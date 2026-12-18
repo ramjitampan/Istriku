@@ -17,7 +17,7 @@ for my $i (1..3) {
     read($s,my $body,$size)==$size or die;
     my $q=decode_json($body);
     die unless $q->{model} eq 'qwen3:4b' && $q->{options}{num_ctx}==4096 &&
-        $q->{stream} && $q->{keep_alive} eq '2m' && $body =~ /Hana/ && $body !~ /RAHASIA/;
+        $q->{stream} && $q->{keep_alive} eq '2m' && $body !~ /Hana/ && $body !~ /RAHASIA/;
     die if $i==2 && $q->{messages}[2]{content} ne 'Halo dunia';
     print $s "HTTP/1.1 200 OK\r\nConnection: close\r\n\r\n";
     print $s '{"message":{"thinking":"RAHASIA"},"done":false}',"\n";
